@@ -1,0 +1,92 @@
+/* Campus Wellness — Pro Style (external CSS only) */
+/* Typography & reset */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+:root{
+  --bg:#0b1220;
+  --surface:#0e1526;
+  --panel:#0f172a;
+  --ink:#e6e9f5;
+  --muted:#99a1bf;
+  --ring:#1b2440;
+  --brand:#7c3aed;     /* violet */
+  --brand-2:#06b6d4;   /* cyan  */
+  --accent:#22c55e;    /* green */
+  --shadow:0 12px 30px rgba(2,6,23,.35);
+  --space-1:.25rem; --space-2:.5rem; --space-3:.75rem; --space-4:1rem;
+  --space-5:1.25rem; --space-6:1.5rem; --space-7:2rem; --space-8:3rem;
+  --radius-1:.5rem; --radius-2:.8rem; --radius-3:1.25rem;
+  --speed:220ms;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#0a1020 40%, #060913);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+img,video{max-width:100%;height:auto;display:block}
+a{color:#9bbcff;text-decoration:none}
+a:hover{text-decoration:underline}
+/* Layout helpers */
+.wrap{max-width:1200px;margin:0 auto;padding:var(--space-6)}
+.section{padding:var(--space-8) 0}
+.stack>*+*{margin-top:var(--space-4)}
+.btn-row{display:flex;gap:var(--space-3);flex-wrap:wrap}
+.display{font-size:clamp(1.8rem,2.5vw+1.4rem,3rem);line-height:1.2}
+.lead{font-size:1.1rem;color:var(--muted);max-width:70ch}
+/* Header - sticky & animated underline nav */
+header{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--brand),var(--brand-2));box-shadow:var(--shadow)}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6)}
+header h1{margin:0;font-size:1.2rem;font-weight:800;letter-spacing:.2px}
+.nav{display:flex;gap:var(--space-5);list-style:none;margin:0;padding:0}
+.nav a{position:relative;color:#fff;font-weight:700}
+.nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#fff;transition:width var(--speed) ease}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%}
+/* Hero */
+.hero{background:linear-gradient(180deg,rgba(124,58,237,.2),rgba(6,182,212,.15));border-bottom:1px solid var(--ring)}
+.hero-grid{display:grid;grid-template-columns:2fr 1fr;gap:var(--space-7);align-items:start}
+.rounded{border-radius:var(--radius-3)}
+.shadow{box-shadow:var(--shadow)}
+.tip{color:var(--muted)}
+/* Cards & elevation */
+.card{background:var(--panel);border:1px solid var(--ring);border-radius:var(--radius-3);padding:var(--space-6);box-shadow:var(--shadow)}
+.hover-lift{transition:transform var(--speed) ease, box-shadow var(--speed) ease, border-color var(--speed) ease}
+.hover-lift:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(2,6,23,.45);border-color:#2a3761}
+/* Grids */
+.grid{display:grid;gap:var(--space-7)}
+.grid-2{display:grid;grid-template-columns:2fr 1fr;gap:var(--space-7)}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-6)}
+/* Buttons */
+.btn{display:inline-block;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#051018;font-weight:800;border:none;padding:.85rem 1.15rem;border-radius:999px;box-shadow:var(--shadow);transition:transform var(--speed) ease, filter var(--speed) ease}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn:active{transform:translateY(0)}
+.btn.outline{background:transparent;color:#c2cffc;border:2px solid #6ea9ff}
+.btn.small{padding:.45rem .75rem;font-size:.9rem}
+/* Table */
+.table{width:100%;border-collapse:separate;border-spacing:0;background:linear-gradient(180deg,#0f1830,#0e162c);border:1px solid var(--ring);border-radius:var(--radius-2);overflow:hidden}
+.table thead th{background:#0b1429;color:#d9e1ff;font-weight:700;padding:.9rem 1rem}
+.table tbody td{padding:.95rem 1rem;border-top:1px solid var(--ring)}
+.table tbody tr:hover{background:#0c1531}
+caption{caption-side:top;text-align:left;padding:var(--space-3) 0;color:var(--muted)}
+/* Form */
+.field{display:grid;gap:.35rem;margin-bottom:var(--space-5)}
+label{font-weight:700}
+input{border:1px solid #263055;background:#0a1020;color:#eaf0ff;padding:.9rem;border-radius:.7rem;outline:none;transition:border-color var(--speed) ease, box-shadow var(--speed) ease}
+input:focus{border-color:#6ea9ff;box-shadow:0 0 0 3px rgba(110,169,255,.25)}
+.actions{display:flex;gap:var(--space-3);flex-wrap:wrap}
+/* Details + Summary */
+.faq summary{cursor:pointer;font-weight:700}
+.faq[open] summary{color:#c3ffea}
+/* Lists */
+.link-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.link-list a{display:inline-block;transition:transform var(--speed) ease}
+.link-list a:hover{transform:translateX(3px)}
+/* Footer */
+footer{border-top:1px solid var(--ring);background:#0a1020}
+.foot{display:flex;flex-wrap:wrap;gap:var(--space-4);align-items:center;justify-content:space-between;padding:var(--space-6)}
+/* Anchor scroll offset (avoid overlap) */
+section{scroll-margin-top:90px}
+/* Responsive */
+@media (max-width: 1080px){
+  .wrap{padding:var(--space-5)}
+}
+@media (max-width: 980px){
+  .hero-grid,.grid-2{grid-template-columns:1fr}
+}

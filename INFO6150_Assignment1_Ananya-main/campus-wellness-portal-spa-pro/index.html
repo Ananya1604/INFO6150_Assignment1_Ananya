@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Wellness — Ananya</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+  <div class="wrap header-bar">
+    <h1>Campus Wellness</h1>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main>
+    <section id="home" class="hero section" aria-labelledby="hero-title">
+      <div class="wrap grid hero-grid">
+        <article class="stack">
+          <h2 id="hero-title" class="display">Breathe. Move. Connect.</h2>
+          <p class="lead">Your campus hub for mental health, fitness, nutrition, and social wellbeing.
+          Join programs, explore resources, and track upcoming events—right here.</p>
+          <p class="btn-row">
+            <a class="btn" href="#events">See Events</a>
+            <a class="btn outline" href="#contact">Join a Program</a>
+          </p>
+
+          <details class="faq">
+            <summary>What does “wellness” include?</summary>
+            <p>Emotional, physical, social, financial, and academic dimensions—supported by inclusive, evidence-based programs.</p>
+          </details>
+        </article>
+
+        <aside aria-label="Featured" class="card media-card">
+          <figure class="rounded shadow">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Students meditating in a quiet hall" />
+            <figcaption>Mindfulness group: Tuesdays & Thursdays @ Quiet Hall</figcaption>
+          </figure>
+          <p class="tip">New here? Read our <a href="https://www.nimh.nih.gov/health/topics" target="_blank" rel="noopener">starter guide to mental health</a>.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="wrap grid-2">
+        <article class="stack">
+          <h2 id="about-title">About the Portal</h2>
+          <p>We collaborate with student orgs and campus services to offer free and low-cost wellness activities.
+          Expect practical workshops, peer communities, and real-world guidance.</p>
+          <div class="media-grid">
+            <article class="card hover-lift">
+              <h3>5-min Mindfulness Audio</h3>
+              <audio controls preload="metadata">
+                <source src="assets/audio/yoga.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+                <a href="assets/audio/yoga.mp3" download>Download audio</a>
+              </audio>
+            </article>
+            <article class="card hover-lift">
+              <h3>Student Talk (Video)</h3>
+              <video controls width="480">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </article>
+          </div>
+        </article>
+        <aside class="card hover-lift" aria-label="Quick Links">
+          <h3>Quick Links</h3>
+          <ul class="link-list">
+            <li><a href="https://988lifeline.org/" target="_blank" rel="noopener">Crisis Lifeline (988)</a></li>
+            <li><a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener">Nutrition Guides</a></li>
+            <li><a href="https://www.cdc.gov/physicalactivity/index.html" target="_blank" rel="noopener">Physical Activity</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="events" class="section" aria-labelledby="events-title">
+      <div class="wrap">
+        <h2 id="events-title">Upcoming Events</h2>
+        <article class="card hover-lift">
+          <table class="table">
+            <caption>September Calendar</caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Event</th>
+                <th scope="col">Location</th>
+                <th scope="col">Register</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sep 16</td>
+                <td>Mindful Breathing Workshop</td>
+                <td>Wellness Center 204</td>
+                <td><a class="btn small" href="#contact">Sign Up</a></td>
+              </tr>
+              <tr>
+                <td>Sep 20</td>
+                <td>Nutrition 101: Eating on a Budget</td>
+                <td>Student Union A</td>
+                <td><a class="btn small" href="#contact">Sign Up</a></td>
+              </tr>
+              <tr>
+                <td>Sep 25</td>
+                <td>Group Run & Stretch</td>
+                <td>Track Field</td>
+                <td><a class="btn small" href="#contact">Sign Up</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap grid-2">
+        <article class="card hover-lift">
+          <h2 id="contact-title">Join a Program</h2>
+          <form action="#" method="post" novalidate>
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Ananya Nagaraja Thathigowdara" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="ananya@northeastern.edu" required />
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="Create a password" required minlength="8" />
+            </div>
+            <div class="field">
+              <label for="program">Program</label>
+              <input list="programs" id="program" name="program" placeholder="Start typing…" />
+              <datalist id="programs">
+                <option value="Mindfulness Basics"></option>
+                <option value="Campus Yoga"></option>
+                <option value="5K Run Group"></option>
+                <option value="Nutrition Coaching"></option>
+              </datalist>
+            </div>
+            <div class="actions">
+              <button class="btn" type="submit">Submit</button>
+              <button class="btn outline" type="reset">Reset</button>
+            </div>
+          </form>
+        </article>
+        <aside class="card hover-lift">
+          <h3>Contact</h3>
+          <p>Prefer a quick chat? <a href="tel:+16175551234">Call our desk</a>.</p>
+          <p>Email us at <a href="mailto:hello@campuswellness.example">hello@campuswellness.example</a>.</p>
+          <p>Office: Wellness Center, 2nd Floor</p>
+          <details class="faq">
+            <summary>Frequently Asked</summary>
+            <p>Programs are open to all students. Most events are free; some require registration.</p>
+          </details>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer>
+  <div class="wrap foot">
+    <small>&copy; 2025 Campus Wellness — built for <strong>Ananya Nagaraja Thathigowdara</strong></small>
+    <address>
+      <a href="tel:+16175551234">+1 (617) 555-1234</a> ·
+      <a href="mailto:hello@campuswellness.example">hello@campuswellness.example</a>
+    </address>
+  </div>
+</footer>
+</html>
+</body>
+</html>
